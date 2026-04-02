@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Theme & Text Changer</title>
+
+<style>
+body {
+    text-align: center;
+    font-family: Arial;
+    transition: 0.3s;
+}
+
+#box {
+    margin: 40px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+    background: lightgray;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<h2 id="text">Dynamic Styling Example</h2>
+
+<div id="box">
+    Click buttons to change style
+</div>
+
+<!-- Buttons -->
+<br>
+
+<button onclick="increaseSize()">Increase Size</button>
+<button onclick="decreaseSize()">Decrease Size</button>
+
+<br>
+
+<button onclick="changeColor()">Change Text Color</button>
+
+<br>
+
+<button onclick="darkMode()">Dark Mode</button>
+<button onclick="lightMode()">Light Mode</button>
+
+<script>
+let size = 20;
+
+// Increase text size
+function increaseSize() {
+    size += 5;
+    document.getElementById("text").style.fontSize = size + "px";
+}
+
+// Decrease text size
+function decreaseSize() {
+    size -= 5;
+    document.getElementById("text").style.fontSize = size + "px";
+}
+
+// Change text color
+function changeColor() {
+    document.getElementById("text").style.color = "red";
+}
+
+// Dark mode
+function darkMode() {
+    document.body.style.backgroundColor = "black";
+    document.body.style.color = "white";
+}
+
+// Light mode
+function lightMode() {
+    document.body.style.backgroundColor = "white";
+    document.body.style.color = "black";
+}
+</script>
+
+</body>
+</html>
